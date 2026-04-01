@@ -1,0 +1,11 @@
+{
+    "students": {
+        "STU001": {
+            "name": "Timothy Kangangi",
+            "email": "Timothy.kangangi@student.moringaschool.com",
+            "year": "1",
+            "courses": []
+        }
+    },
+    "courses": {}
+}
